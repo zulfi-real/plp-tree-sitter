@@ -1,0 +1,20 @@
+===== b'def sapa(nama):\n    return nama\n'
+(module (function_definition name: (identifier) parameters: (parameters (identifier)) body: (block (return_statement (identifier)))))
+children: [('def', 'anonim'), ('identifier', 'bernama'), ('parameters', 'bernama'), (':', 'anonim'), ('block', 'bernama')]
+named_children: ['identifier', 'parameters', 'block']
+has_error: False
+===== b'if x > 1:\n    y = 1\nelse:\n    y = 2\n'
+(module (if_statement condition: (comparison_operator (identifier) (integer)) consequence: (block (expression_statement (assignment left: (identifier) right: (integer)))) alternative: (else_clause body: (block (expression_statement (assignment left: (identifier) right: (integer)))))))
+children: [('if', 'anonim'), ('comparison_operator', 'bernama'), (':', 'anonim'), ('block', 'bernama'), ('else_clause', 'bernama')]
+named_children: ['comparison_operator', 'block', 'else_clause']
+has_error: False
+===== b'class Kucing:\n    def meong(self):\n        return 1\n'
+(module (class_definition name: (identifier) body: (block (function_definition name: (identifier) parameters: (parameters (identifier)) body: (block (return_statement (integer)))))))
+children: [('class', 'anonim'), ('identifier', 'bernama'), (':', 'anonim'), ('block', 'bernama')]
+named_children: ['identifier', 'block']
+has_error: False
+===== b'def sapa(nama)\n    return nama\n'
+(module (ERROR (identifier) (parameters (identifier)) (identifier)))
+children: [('def', 'anonim'), ('identifier', 'bernama'), ('parameters', 'bernama'), ('return', 'anonim'), ('identifier', 'bernama')]
+named_children: ['identifier', 'parameters', 'identifier']
+has_error: True
